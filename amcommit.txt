@@ -1,3 +1,5 @@
 demofile to try am commit 1
 
-demo changes merge
+demo changes merge remote
+ 
+ the local change 
